@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oscar Nahuel Rodriguez | Portafolio Web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+
+  <!-- Barra de Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">Nahuel<span>Rodriguez</span></a>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre Mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Cambiar tema">☀️</button>
+        <button id="menuToggle" class="btn-icon mobile-only" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sección Hero -->
+  <section id="inicio" class="hero">
+    <div class="container hero-content">
+      <span class="badge">Disponible para proyectos</span>
+      <h1>Hola, soy <span class="highlight">Oscar Nahuel Rodriguez</span></h1>
+      <p class="subtitle">Estudiante y Futuro Desarrollador de Videojuegos.</p>
+      <div class="hero-buttons">
+        <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+        <a href="#contacto" class="btn btn-outline">Contactarme</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Sobre Mí -->
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <h2 class="section-title">Sobre Mí</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hola, mi nombre es Nahuel Rodriguez, estudiante en la carrera de Desarrollo y Producción de Videojuegos en la Universidad Nacional de José Clemente Paz. También soy estudiante en la Tecnicatura en Informática de la Universidad Nacional de General Sarmiento.</p>
+          <p>Actualmente me enfoco en estudiar las nuevas tecnologías del momento y el uso de la IA en el ámbito de la informática.</p>
+        </div>
+        <div class="skills-box">
+          <h3>Habilidades Técnicas</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Diseño Responsivo</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">IA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Proyectos -->
+  <section id="proyectos" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Mis Proyectos</h2>
+      
+      <!-- Botones de Filtro -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="juego">Videojuegos</button>
+      </div>
+
+      <!-- Cuadrícula de Proyectos -->
+      <div class="projects-grid" id="projectsGrid">
+        
+        <!-- Proyecto 1 -->
+        <article class="project-card" data-category="juego">
+          <div class="project-img">
+            <img src="img/principio.jpeg" alt="El sapo y El taco">
+          </div>
+          <div class="project-info">
+            <h3>El sapo y El taco</h3>
+            <p>Suma puntos en la menor cantidad de tiempo establecido.</p>
+            <div class="project-tags">
+              <span>Velocidad</span><span>Scratch</span><span>2D</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="link-btn" data-project="sapo" data-type="proyecto">Ver proyecto</button>
+              <button type="button" class="link-btn" data-project="sapo" data-type="repo">Repositorio</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="project-card" data-category="juego">
+          <div class="project-img">
+            <img src="img/titulo.jpeg" alt="Una aventura genérica">
+          </div>
+          <div class="project-info">
+            <h3>Una aventura genérica</h3>
+            <p>De aventura no tiene nada, solo conceptos genéricos para el desarrollo de este juego.</p>
+            <div class="project-tags">
+              <span>RPG Maker MZ</span><span>2D</span><span>Diseño de Niveles</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="link-btn" data-project="aventura" data-type="proyecto">Ver proyecto</button>
+              <button type="button" class="link-btn" data-project="aventura" data-type="repo">Repositorio</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Proyecto 3 -->
+        <article class="project-card" data-category="juego">
+          <div class="project-img">
+            <img src="img/juego zombie.jpeg" alt="Juego de supervivencia">
+          </div>
+          <div class="project-info">
+            <h3>Juego de supervivencia</h3>
+            <p>Prototipo interactivo con oleadas de enemigos y sistema de puntuación.</p>
+            <div class="project-tags">
+              <span>Acumulación de puntos</span><span>Godot</span><span>Diseño de enemigos</span><span>Gemini</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="link-btn" data-project="supervivencia" data-type="proyecto">Ver proyecto</button>
+              <button type="button" class="link-btn" data-project="supervivencia" data-type="repo">Repositorio</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section id="contacto" class="section">
+    <div class="container contact-container">
+      <h2 class="section-title">Contacto</h2>
+      <p class="contact-desc">¿Tienes una propuesta o quieres trabajar juntos? Mandame un mail a <strong>Nahuel.r.00@outlook.com</strong>.</p>
+      
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" placeholder="Tu nombre completo" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo Electrónico</label>
+          <input type="email" id="email" placeholder="tu@correo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Enviar Mensaje</button>
+        <p id="formFeedback" class="form-feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Oscar Nahuel Rodriguez. Construido con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Ventana Modal para Proyectos y Repositorios -->
+  <div id="projectModal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content">
+      <button type="button" id="closeModal" class="modal-close" aria-label="Cerrar ventana">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
